@@ -274,6 +274,12 @@ a.card-box:hover { border-color: var(--accent); }
 .transfer-grid dt { font-weight: 600; margin-bottom: 4px; }
 .transfer-grid dd { margin: 0; color: var(--ink-2); font-size: 0.95rem; }
 
+/* ---------- research: full-width figure ---------- */
+.stack { padding-block: 40px; border-top: 1px solid var(--line); display: flex; flex-direction: column; gap: 28px; }
+.plate-wide { max-width: 1000px; }
+.plate-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.plate-scroll img { width: 100%; min-width: 680px; height: auto; }
+
 /* ---------- research list ---------- */
 .r-projects { padding-block: 40px; border-top: 1px solid var(--line); }
 .r-projects h2 { margin-bottom: 20px; }
