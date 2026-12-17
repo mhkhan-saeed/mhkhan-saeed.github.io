@@ -27,7 +27,7 @@ links:
 
 # The CV file people download. Replace the PDF in src/assets/files/ to update it.
 cv_file: assets/files/Khan_CV.pdf
-cv_updated: October 2026
+cv_updated: December 2026
 
 # Photo used on the home and About pages.
 photo: assets/img/headshot-800.jpg
