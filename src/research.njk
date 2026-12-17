@@ -2,18 +2,30 @@
 layout: layouts/base.njk
 permalink: research.html
 title: Research
-description: Molybdenum oxide catalysts for converting lignin- and fermentation-derived oxygenates into aromatics and olefins at ambient hydrogen pressure.
+description: "Process development, failure analysis and surface characterization on a gas–solid surface reaction: molybdenum oxide catalysts that convert biomass waste into petrochemical aromatics."
 ---
 <div class="wrap page">
   <header class="page-head">
     <p class="eyebrow">Research</p>
-    <h1>Drop-in aromatics and olefins from biomass, over molybdenum oxide</h1>
-    <p class="lead">Lignin vapors and some fermentation byproducts are rich in exactly the ring structures and C=C bonds the chemical industry wants, but they carry too much oxygen. My Ph.D. work uses hydrodeoxygenation (HDO) over molybdenum oxide to remove that oxygen at ambient hydrogen pressure, without sulfur or noble metals, and asks what it takes to make the chemistry work on real feeds.</p>
+    <h1>Process development and failure analysis on a gas–solid surface reaction</h1>
+    <p class="lead">My Ph.D. converts biomass waste into petrochemical aromatics over molybdenum oxide surfaces. The work runs the same loop a process engineer runs: change the process conditions and materials, measure the surface, find the root cause of a performance loss, and test a fix. I led three of the four projects below and co-authored the fourth.</p>
   </header>
+
+  <section class="transfer" aria-labelledby="r-transfer">
+    <h2 id="r-transfer">What carries over to semiconductor processing</h2>
+    <dl class="transfer-grid">
+      <div><dt>Surface reactions under controlled atmospheres</dt><dd>Reduction, oxidation and carburization of oxide surfaces in packed-bed and tube-flow reactors, thermal annealing, and Iridium deposition by PVD sputtering over MoO<sub>3</sub>.</dd></div>
+      <div><dt>Characterization and metrology</dt><dd>XPS, XRD, Raman, FTIR, SEM, TEM, TGA, BET, pulse chemisorption, TPR/TPD/TPO, GC and GC-MS, ICP-OES.</dd></div>
+      <div><dt>Failure analysis and corrective action</dt><dd>Traced 30–70% activity loss to four concurrent failure mechanisms and tested 6+ corrective-action protocols.</dd></div>
+      <div><dt>Process statistics</dt><dd>Design of experiments across 16 formulations, SPC charts (I-MR, X-bar/R) for reactor stability, and fishbone root-cause analysis.</dd></div>
+      <div><dt>Tool ownership</dt><dd>Primary owner of a packed-bed reactor system, GC/GC-MS, and chemisorption and physisorption instruments, including maintenance and troubleshooting.</dd></div>
+      <div><dt>Fabrication coursework</dt><dd>Micro and Nanofabrication (MEMS), EPFL via Coursera: CVD, PECVD, PVD, ALD, plasma physics, reactive ion etching and wet etching.</dd></div>
+    </dl>
+  </section>
 
   <section class="split" aria-labelledby="r-picture">
     <div class="prose">
-      <h2 id="r-picture">The big picture</h2>
+      <h2 id="r-picture">The research problem</h2>
       <p>Biomass is broken down into lignin-derived vapors or fermented into small aromatic molecules. A packed bed of molybdenum oxide then removes the oxygen and leaves aromatics such as benzene, toluene and xylenes, plus light olefins. Those products are the same molecules a refinery or cracker already makes, so they can feed existing petrochemical plants and the products made from them.</p>
       <p>Getting there needs three things: kinetics that hold for mixed feeds, a catalyst that lasts, and a product slate that pays. Each of my projects tackles one of them.</p>
     </div>
@@ -58,15 +70,16 @@ description: Molybdenum oxide catalysts for converting lignin- and fermentation-
   <section class="split" aria-labelledby="r-how">
     <div class="prose">
       <h2 id="r-how">How I work</h2>
-      <p>Most of my experiments run in gas-phase packed-bed microreactors that I set up and operate: liquid oxygenates are fed by syringe pump into hydrogen, vaporized in a heated pre-heater, passed over a small bed of catalyst, and analyzed online by gas chromatography.</p>
-      <p>Before trusting a rate, I check for internal and external mass-transfer limits so the numbers reflect surface chemistry. I then pair the kinetics with characterization of fresh and spent catalysts to connect what the rates show to what has changed on the catalyst.</p>
+      <p>I am the primary owner of the group's packed-bed reactor system, GC/GC-MS, and Micromeritics chemisorption and physisorption instruments, and the group's lab safety inspector. Liquid feeds are delivered by syringe pump into hydrogen, vaporized, passed over a small catalyst bed, and analyzed online by gas chromatography. I modified the system to run the mixed-feed (co-feed) study.</p>
+      <p>I keep the tool running with the same methods a fab uses. SPC charts (I-MR, X-bar/R) flag carbon-balance deviations and track reactor stability. A fishbone analysis found the root cause of microreactor–GC-MS gas leaks, which I eliminated by replacing gas-delivery components, reactor tubes and seals. I installed a new GC-TCD manifold to restore detector signal, and isolated an FTIR–DRIFTS failure to the reaction chamber by component-level testing, recovering measurable spectra from flat baselines.</p>
+      <p>A Python pipeline I built for automated GC peak detection and integration, using an AI-assisted (Claude) workflow, cut chromatogram processing from 2 h to 5 min per batch.</p>
       <ul class="chips">
-        <li>Packed-bed kinetics</li><li>Rate laws and mechanism</li><li>Online GC / GC-MS</li><li>TPR · TPD · pulse titration</li><li>BET</li><li>XRD</li><li>XPS</li><li>Raman · FTIR</li><li>SEM · TEM</li><li>Python · JMP · DoE</li>
+        <li>Tool ownership</li><li>SPC (I-MR, X-bar/R)</li><li>Fishbone root-cause analysis</li><li>Design of experiments</li><li>Online GC / GC-MS</li><li>XPS · XRD · Raman</li><li>SEM · TEM</li><li>PVD sputtering</li><li>Python automation</li>
       </ul>
     </div>
     <figure class="plate">
       <img src="assets/img/figures/packed-bed-reactor-setup.png" alt="Schematic of the packed-bed microreactor: hydrogen and nitrogen with syringe-fed oxygenates pass through a pre-heater into a MoO3 catalyst bed packed with glass beads and glass wool, then through a heated transfer line to an online gas chromatograph." loading="lazy">
-      <figcaption>The packed-bed microreactor and online GC used across my projects.</figcaption>
+      <figcaption>The packed-bed reactor system and online GC that I own and maintain, used across my projects.</figcaption>
     </figure>
   </section>
 </div>

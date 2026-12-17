@@ -10,7 +10,7 @@
         <li><a class="btn" href="{{ site.cv_file }}">Download CV</a></li>
         {%- for l in site.links %}<li><a class="btn" href="{{ l.url }}" target="_blank" rel="noopener">{{ l.label }}</a></li>{% endfor %}
       </ul>
-      <p class="hero-contact">{{ site.email }}{% if site.phone %} · {{ site.phone }}{% endif %} · {{ site.location }}</p>
+      <p class="hero-contact">{{ site.email }}{% if site.email_personal %} · {{ site.email_personal }}{% endif %}{% if site.phone %} · {{ site.phone }}{% endif %} · {{ site.location }}</p>
     </div>
     <figure class="hero-photo">
       <img src="{{ site.photo }}" alt="Portrait of {{ site.name }}" width="800" height="800">

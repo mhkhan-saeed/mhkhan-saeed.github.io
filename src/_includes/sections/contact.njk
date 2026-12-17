@@ -2,10 +2,11 @@
   <div class="wrap contact-inner">
     <div>
       <h2 id="home-contact">Let’s talk</h2>
-      <p>If your team works on catalysts that behave in the lab and misbehave in the plant, I would enjoy that conversation.</p>
+      <p>If your team develops or sustains deposition, etch or surface-treatment processes and needs an engineer who traces a drifting process back to its root cause, I would enjoy that conversation.</p>
     </div>
     <dl class="contact-list">
-      <div><dt>Email</dt><dd><a href="mailto:{{ site.email }}">{{ site.email }}</a></dd></div>
+      <div><dt>{% if site.email_personal %}Email (Iowa State){% else %}Email{% endif %}</dt><dd><a href="mailto:{{ site.email }}">{{ site.email }}</a></dd></div>
+      {%- if site.email_personal %}<div><dt>Email (personal)</dt><dd><a href="mailto:{{ site.email_personal }}">{{ site.email_personal }}</a></dd></div>{% endif %}
       {%- if site.phone %}<div><dt>Phone</dt><dd><a href="tel:{{ site.phone | replace('-', '') }}">{{ site.phone }}</a></dd></div>{% endif %}
       {%- for l in site.links %}<div><dt>{{ l.label }}</dt><dd><a href="{{ l.url }}" target="_blank" rel="noopener">{{ l.url | replace('https://', '') | replace('www.', '') | truncate(44, true, '…') }}</a></dd></div>{% endfor %}
     </dl>

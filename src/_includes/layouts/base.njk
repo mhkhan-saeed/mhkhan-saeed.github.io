@@ -47,6 +47,7 @@
       <p>{{ site.title }}, {{ site.affiliation }} · {{ site.location }}</p>
       <p>
         <a href="mailto:{{ site.email }}">{{ site.email }}</a>
+        {%- if site.email_personal %} · <a href="mailto:{{ site.email_personal }}">{{ site.email_personal }}</a>{% endif %}
         {%- if site.phone %} · <a href="tel:{{ site.phone | replace('-', '') }}">{{ site.phone }}</a>{% endif %}
       </p>
     </div>

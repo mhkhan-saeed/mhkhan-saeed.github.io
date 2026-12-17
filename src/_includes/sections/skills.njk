@@ -1,0 +1,19 @@
+{#- Skills shown on the home page. They come from the "skills" list in src/_data/cv.yml,
+    so the home page and the CV page always match. -#}
+<section aria-labelledby="home-skills">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="home-skills">What I bring</h2>
+      <a class="more" href="cv.html">Full CV</a>
+    </div>
+    {%- if cv.summary %}
+    <ul class="highlights">
+      {#- The first summary line repeats the headline above, so it is skipped here. -#}
+      {%- for s in cv.summary %}{% if not loop.first %}<li>{{ s | safe }}</li>{% endif %}{% endfor %}
+    </ul>
+    {%- endif %}
+    <dl class="skill-grid">
+      {%- for s in cv.skills %}<div><dt>{{ s.area }}</dt><dd>{{ s.items | safe }}</dd></div>{% endfor %}
+    </dl>
+  </div>
+</section>

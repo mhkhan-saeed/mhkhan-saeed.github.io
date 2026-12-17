@@ -1,77 +1,92 @@
 # ---------------------------------------------------------------
-# CV PAGE. Each list is one section of the CV page, in this order.
+# CV PAGE. Mirrors the downloadable CV (src/assets/files/Khan_CV.pdf),
+# section by section. When you update the PDF, update this file too.
+# The "summary" and "skills" lists also appear on the home page.
 # To remove a whole section, delete it (from its heading line down).
-# The downloadable PDF is separate: replace src/assets/files/Khan_CV.pdf.
 # ---------------------------------------------------------------
 
-education:
-  - years: 2027 (expected)
-    what: Ph.D., Chemical Engineering
-    where: Iowa State University, Ames, Iowa
-    note: "Advisor: Prof. Brent H. Shanks"
-  - years: "2025"
-    what: M.Eng., Chemical Engineering
-    where: Iowa State University, Ames, Iowa
-    note: "GPA 3.96 / 4.00"
-  - years: "2021"
-    what: B.Sc., Chemical Engineering
-    where: Bangladesh University of Engineering and Technology (BUET), Dhaka
-    note: "GPA 3.62 / 4.00"
-
-experience:
-  - years: 2022–present
-    what: Graduate Research Assistant
-    where: Dept. of Chemical and Biological Engineering, Iowa State University
-    points:
-      - Kinetic and mechanistic studies of hydrodeoxygenation in mixed lignin-derived feeds over MoO<sub>3</sub>; developed a kinetic approach to rank competitive adsorption.
-      - Synthesized and characterized 15+ supported molybdenum oxide catalysts to relate support properties to activity and selectivity.
-      - Diagnosed catalyst deactivation by pairing long-run kinetics with surface and bulk characterization; developed regeneration and pretreatment protocols.
-      - Screened 10+ MoO<sub>3</sub>-based catalysts for converting bio-derived 3-methylanisole to BTX, and proposed an integrated industrial process.
-  - years: 2023
-    what: Teaching Assistant
-    where: Iowa State University
-    points:
-      - "CH E 4260, Chemical Engineering Laboratory II: instructed mass transfer and staged-operations experiments for 24 students."
-      - "CH E 4060, Environmental Chemodynamics: weekly help sessions, homework solutions and grading for 30 students."
-  - years: 2021–2022
-    what: Health, Safety and Environment Intern
-    where: Chevron Bangladesh Business Unit, Dhaka
-    points:
-      - Reviewed internal safety audits and recommended 10+ corrective actions.
-      - Updated the regulatory compliance workbook and wrote monthly “Safety Moment” briefings.
-  - years: 2021
-    what: Research Assistant
-    where: Institute of Water and Flood Management, BUET
-    points:
-      - Assessed 100+ water and 20+ soil samples across two transboundary river basins; co-authored a policy-oriented report proposing a national water-quality monitoring framework.
-  - years: 2019–2021
-    what: Undergraduate Research Assistant
-    where: Dept. of Chemical Engineering, BUET
-    points:
-      - Turned coconut husk into Ni-activated biochar by pyrolysis and tested it as an adsorbent for dye removal from wastewater.
+summary:
+- Chemical Engineering PhD candidate (expected February 2027) with 4+ years of hands-on experience in process development, surface reactions, materials synthesis and characterization, wet chemistry, and data-driven root-cause analysis.
+- 'Led three cross-functional projects converting biomass waste into petrochemical aromatics: improved xylene selectivity by 17%; linked up to 70% catalyst activity loss to surface reduction and carbon buildup; quantified 6.4× stronger aliphatic adsorption as the root cause of aromatic yield suppression in mixed feeds.'
+- Owned a packed-bed reactor and three analytical instruments, as well as handled required maintenance and troubleshooting; used statistical process control (SPC) charts to monitor reactor stability.
+- Completed coursework in thin-film deposition, etching, and metrology; pursuing semiconductor process engineering/development roles.
 
 skills:
-  - area: Catalysis & reaction engineering
-    items: Reaction kinetics and mechanism development · packed-bed reactor design and operation · deactivation diagnosis and stabilization · mass-transfer checks (Mears, Weisz–Prater) · structure–activity–selectivity relationships · supported metal-oxide synthesis (incipient wetness, wet impregnation) and screening
-  - area: Characterization
-    items: GC, GC-MS · chemisorption (TPR, TPD, pulse titration) · BET physisorption · XRD · XPS · Raman · FTIR · SEM, TEM · ICP-OES
-  - area: Data & statistics
-    items: Python (NumPy, SciPy, Pandas) · MATLAB · JMP · R · Excel · OriginPro · Power BI · CasaXPS · Design of Experiments (full/fractional factorial) · Statistical Process Control · root-cause analysis
+- area: Materials synthesis and gas phase processing
+  items: Solution-based synthesis and precursor deposition on oxide substrates; solution-phase chemical reduction; Iridium deposition (PVD-sputtering) over MoO<sub>3</sub>; thermal annealing; controlled-atmosphere reduction, oxidation, and carburization in packed-bed and tube-flow reactors; surface reaction kinetics and adsorption modeling; heat- and mass-transfer analysis.
+- area: Materials characterization and metrology
+  items: XRD; Raman; FTIR; SEM; TGA; BET surface area; pulse chemisorption; temperature-programmed methods (TPR, TPD, TPO); GC and GC-MS; XPS; TEM; ICP-OES.
+- area: Process development and statistics
+  items: 'Design of Experiments (DOE: full/fractional factorial); SPC charts (I-MR, X-bar/R); root-cause analysis (fishbone/Ishikawa); regression and parameter estimation; process optimization.'
+- area: Data and software
+  items: Python; MATLAB; JMP; R; MS Excel; OriginPro; AI-assisted data automation.
+- area: Fabrication knowledge
+  items: 'Micro and Nanofabrication (MEMS), EPFL via Coursera: Chemical Vapor Deposition (CVD); Plasma-Enhanced Chemical Vapor Deposition (PECVD); Physical Vapor Deposition (PVD); Atomic Layer Deposition (ALD); Plasma Physics; Reactive Ion Etching (RIE); Wet Etching.'
 
-awards:
-  - years: 2026
-    what: CBE Perfect Pitch Award, second place
-    where: Dept. of Chemical and Biological Engineering, Iowa State University
-  - years: 2025–2026
-    what: Lead author, Sun Grant Program proposal (USDA–NIFA, North Central Region)
-    where: "Proposal on MoO<sub>3</sub> deactivation, with Prof. Brent Shanks as PI. Not selected for funding."
-  - years: 2022
-    what: George W. Parrott Centennial Graduate Fellowship
-    where: Iowa State University
-  - years: 2022
-    what: CBE Excellence Fellowship
-    where: Dept. of Chemical and Biological Engineering, Iowa State University
+experience:
+- years: August 2022–Present
+  what: Graduate Research Assistant
+  where: Department of Chemical and Biological Engineering (CBE), Iowa State University, Ames, IA
+  points:
+  - <strong>Catalyst failure analysis:</strong> To identify what limits catalyst lifetime in continuous operation, correlated time on stream kinetics with surface and bulk characterization (XPS, XRD, TGA, Raman, SEM, TEM); traced 30–70% activity loss to four concurrent failure mechanisms, including conversion to a 20× less active phase, and showed the decay rate varies 5× with feed composition.
+  - <strong>Corrective-action testing:</strong> To extend catalyst lifetime, designed and evaluated 6+ pretreatment and regeneration protocols; quantified a persistent 33% productivity loss per 20 h cycle, establishing that pretreatment cannot stabilize the catalyst; achieved full activity recovery via calcination.
+  - <strong>Mixed-feed kinetic modeling:</strong> To predict catalyst performance on realistic multi-component feeds, built a kinetic model from 100+ controlled flow reactor experiments; ranked 7 feed molecules across a 70× surface-binding range, showed single-feed tests overestimate aromatic selectivity up to 4× and proposed a staged reactor design.
+  - <strong>DOE screening and optimization:</strong> To maximize p-xylene production from a lignin-derived feed, applied a design of experiments screen across 16 catalyst formulations varying support and Mo loading; doubled xylene selectivity (15% to 32%) and tripled p-xylene selectivity (3.5% to 11%) by tuning the surface properties.
+  - <strong>Catalyst design rules:</strong> To identify what controls catalyst activity versus unwanted byproducts, synthesized and characterized 15 catalysts on 5 support materials; found two independent surface descriptors explaining a 12× activity span and 3–16% byproduct range, providing a catalyst selection roadmap.
+  - <strong>Tool ownership and safety:</strong> Primary owner of the group's packed-bed reactor system, GC/GC-MS, and Micromeritics chemisorption and physisorption instruments; modified the reactor system to run the mixed-feed (co-feed) study; serve as the group's lab safety inspector.
+  - <strong>Quality control and troubleshooting:</strong> Applied SPC (I-MR, X-bar/R charts) to detect carbon-balance deviations and assess reactor stability; identified the root cause of microreactor–GC-MS gas leaks via fishbone analysis and eliminated them by replacing gas-delivery components, reactor tubes, and seals; installed a new GC-TCD manifold to restore detector signal for critical analyses; isolated FTIR–DRIFTS failure to the reaction chamber via component-level testing, recovering measurable spectra from flat baselines.
+  - <strong>Data automation:</strong> Developed a Python pipeline for automated GC peak detection and area integration, leveraging an AI-assisted (Claude) workflow, reducing chromatogram processing from 2 h to 5 min per batch.
+  - <strong>Training and collaboration:</strong> Trained and mentored two undergraduate researchers and trained fellow graduate students on lab techniques; collaborated with three partner research groups, including a computational (DFT) group, to pair experimental kinetics with theory.
+  - <strong>Scientific communication:</strong> Lead-authored a $60K USDA-NIFA proposal on catalyst deactivation; preparing two first-author manuscripts (MoO<sub>3</sub> deactivation; 3-methylanisole to BTX); presented at technical conferences including the AIChE Annual Meeting (2024, 2026) and the North American Catalysis Society Meeting (2025).
+- years: January 2023–December 2023
+  what: Teaching Assistant
+  where: Department of Chemical and Biological Engineering, Iowa State University, Ames, IA
+  points:
+  - Led liquid-liquid extraction and absorption unit-operations labs for 24 senior students (equipment and safety training, report grading) and weekly problem-solving sessions for 30 students in ‘Environmental Chemodynamics’.
+- years: October 2021–February 2022
+  what: HSE Intern
+  where: Chevron, Dhaka, Bangladesh
+  points:
+  - Reviewed internal safety audit findings and proposed approximately 10 corrective actions to address significant safety concerns, including safety valve upgrades and replacement.
+  - Evaluated 200+ reported injuries, near misses, and positive safety observations using SWOT and Pareto analyses to identify recurring patterns and prioritize opportunities for safety improvement.
+  - Updated applicable compliance records within an 8,000+ entry regulatory workbook; developed four “Safety Moment” presentations translating catastrophic chemical plant incidents into lessons for incident prevention.
 
-service:
-  - Vice President (2024–25) and Professional Development Chair (2023–24), Chemical Engineering Graduate Student Organization, Iowa State
-  - "Member: NSF Engineering Research Center for Biorenewable Chemicals (CBiRC) · AIChE · Great Plains Catalysis Society · Tau Beta Pi, Iowa Alpha"
+education:
+- years: February 2027 (expected)
+  what: Doctor of Philosophy, Chemical Engineering
+  where: Iowa State University (ISU), Ames, IA, USA
+  note: 'GPA: 3.96/4.00'
+- years: May 2025
+  what: Master of Engineering, Chemical Engineering
+  where: Iowa State University (ISU), Ames, IA, USA
+  note: 'GPA: 3.96/4.00'
+- years: February 2021
+  what: Bachelor of Science, Chemical Engineering
+  where: Bangladesh University of Engineering and Technology (BUET), Dhaka, Bangladesh
+  note: 'GPA: 3.62/4.00'
+
+leadership:
+- years: 2023–2025
+  what: Chemical Engineering Graduate Student Organization, ISU
+  points:
+  - <strong>Professional Development Chair (2023–24):</strong> Organized and facilitated 8 professional development events, recruiting speakers on AI in research, literature review, characterization resources, and intellectual property; coordinated a 5-member industry panel on professional networking and career opportunities.
+  - <strong>Vice President (2024–25):</strong> Organized department-wide community events, including a semesterly graduate student picnic, game nights, and socials; facilitated professional development events.
+
+memberships: American Institute of Chemical Engineers (AIChE); Great Plains Catalysis Society (GPCS); Center for Biorenewable Chemicals (CBiRC); Tau Beta Pi, Iowa Alpha.
+
+publications_note: 2 additional peer-reviewed review articles (J. Environ. Manage., 2023; RSC Adv., 2025) and 7 conference presentations. Full publication list on the [Publications](publications.html) page and Google Scholar.
+
+honors:
+- years: November 2026
+  what: Manuscript Co-reviewer, ACS Catalysis
+  where: American Chemical Society
+- years: May 2026
+  what: Second Place, CBE Perfect Pitch Award (3-minute research pitch)
+  where: Iowa State University
+- years: August 2022
+  what: George W. Parrott Centennial Graduate Fellowship
+  where: CBE, Iowa State University
+- years: August 2022
+  what: CBE Excellence Fellowship
+  where: Iowa State University
+

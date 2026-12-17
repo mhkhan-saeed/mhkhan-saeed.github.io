@@ -19,7 +19,7 @@ papers:
     open_access: true
     role: First author
     project: research-competitive-hdo.html
-    summary: Measures how mixed lignin-derived oxygenates compete for the same active sites on MoO<sub>3</sub>, and introduces a kinetic route to rank how strongly each one adsorbs.
+    summary: Measures how mixed lignin-derived oxygenates compete for the same active sites on MoO<sub>3</sub>; the kinetic model ranks feed molecules across a 70× range in surface binding and shows single-feed tests overestimate aromatic selectivity by up to 4×.
 
   - authors: Kohler, A. J.; Khan, M. H.; Shanks, B. H.
     title: Identification of Sabatier Descriptors for Hydrodeoxygenation Activity and Selectivity on Supported Molybdenum Oxide Catalysts
@@ -29,7 +29,7 @@ papers:
     doi: 10.1021/acscatal.4c07504
     role: Co-author · catalyst synthesis, characterization and data interpretation
     project: research-sabatier-descriptors.html
-    summary: Links properties of the oxide support to the activity and product selectivity of supported molybdenum oxide catalysts.
+    summary: Across 15 catalysts on 5 supports, two independent surface descriptors explain a 12× activity span and a 3–16% byproduct range in supported molybdenum oxide catalysts.
 
   - authors: Sporsho, S. S.; Saha, D.; Khan, M. H.; Rahman, M. S.; Rukh, M.; Islam, M. R.; Chakma, T.; Haque, F.; Roy, H.; Sarkar, D.; Islam, M. S.
     title: Insights into adsorbent-based pharmaceutical wastewater treatment and future developments toward sustainability
@@ -60,6 +60,10 @@ in_preparation:
     project: research-3-methylanisole-to-btx.html
 
 talks:
+  - authors: Khan, M. H.; Shanks, B. H.
+    title: Investigation of the Complex Phenomenon of Molybdenum Oxide (MoO<sub>3</sub>) Catalyst Deactivation during Hydrodeoxygenation
+    venue: AIChE Annual Meeting, Minneapolis (talk 702d)
+    year: 2026
   - authors: Khan, M. H.; Kohler, A. J.; Fard, Z. H.; Roling, L. T.; Shanks, B. H.
     title: Kinetic Analysis of Competitive Hydrodeoxygenation of Lignin-derived Molecules over Bulk MoO<sub>3</sub> Catalyst
     venue: AIChE Annual Meeting
@@ -70,6 +74,10 @@ talks:
     year: 2024
 
 posters:
+  - authors: Khan, M. H.
+    title: Meet the Industry Candidates Poster Session, Catalysis and Reaction Engineering (Session 391, Board 36)
+    venue: AIChE Annual Meeting, Minneapolis
+    year: 2026
   - authors: Khan, M. H.; Shanks, B. H.
     title: Elucidating Molybdenum Trioxide (MoO<sub>3</sub>) Deactivation during the Ambient Pressure Hydrogenation of Lignin-Derived Model Compounds
     venue: 29th North American Catalysis Society Meeting

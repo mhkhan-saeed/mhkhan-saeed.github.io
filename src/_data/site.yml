@@ -10,12 +10,15 @@ advisor: Prof. Brent H. Shanks
 location: Ames, Iowa
 
 # One sentence that appears under your name on the home page.
-headline: I design and diagnose molybdenum oxide catalysts that turn biomass-derived molecules into drop-in aromatics and olefins at ambient hydrogen pressure.
+headline: Chemical engineer with 4+ years of hands-on experience in process development, surface reactions, materials synthesis and characterization, wet chemistry, and data-driven root-cause analysis.
 
 # The "what I'm looking for" line on the home page. Leave blank ("") to hide it.
-seeking: Seeking full-time roles in catalysis R&D, reaction engineering and process development from mid-2027.
+seeking: Pursuing semiconductor process engineering and process development roles · Ph.D. expected February 2027
 
-email: mhkhansaeed@gmail.com
+# Your emails. "email" is the main one (used by the Email me button).
+# Delete the email_personal line to show only one address.
+email: mhkhan@iastate.edu
+email_personal: mhkhansaeed@gmail.com
 phone: 515-815-4084            # Delete this line to remove your phone number from the site.
 
 # Profile links. Delete a line to hide that button; add ORCID or ResearchGate the same way.
@@ -33,4 +36,4 @@ cv_updated: December 2026
 photo: assets/img/headshot-800.jpg
 
 # Text search engines and link previews (LinkedIn, Slack) show for the site.
-description: Mahmudul Hasan Khan, Ph.D. candidate in chemical engineering at Iowa State University. Heterogeneous catalysis, reaction kinetics, catalyst deactivation and bio-based aromatics.
+description: Mahmudul Hasan Khan, chemical engineering Ph.D. candidate at Iowa State University. Process development, surface reactions, materials characterization and metrology, SPC and root-cause analysis. Pursuing semiconductor process engineering roles.

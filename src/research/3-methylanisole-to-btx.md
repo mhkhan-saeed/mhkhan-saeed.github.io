@@ -7,19 +7,20 @@ status_kind: progress
 role: Lead researcher
 reaction: 3-methylanisole <span class="arrow">→</span> toluene · xylenes · benzene
 # card_link: add a link here (e.g. the DOI once published) to make this project card clickable.
-summary: Some yeast strains used in bioethanol plants make 3-methylanisole from sugar. I am developing an ambient-pressure route that converts it over MoO<sub>3</sub> into BTX aromatics, and sketched how it could plug into existing plants.
+summary: A design-of-experiments screen across 16 catalyst formulations doubled xylene selectivity (15% to 32%) and tripled p-xylene selectivity (3.5% to 11%) by tuning the catalyst's surface properties.
 lead: Benzene, toluene and xylenes (BTX) are among the most important building blocks in the chemical industry, and they come almost entirely from petroleum. This project explores a bio-based route that bioethanol plants could add to their existing process.
 image: assets/img/figures/3ma-to-btx-process.png
 thumb: assets/img/figures/3ma-to-btx-process.png
 image_alt: "Proposed process: yeast fermentation of first- and second-generation sugars produces 3-methylanisole, which is co-fed with lignin vapor into an HDO reactor; the products are separated within existing petroleum infrastructure into gaseous hydrocarbons, benzene, toluene, xylenes and C9 aromatics, with phenolics recycled to the reactor."
 image_caption: Proposed integrated process. Fermentation-derived 3-methylanisole and lignin vapor are deoxygenated together, and the aromatics are separated in existing petroleum infrastructure. Concept diagram.
 skills:
-  - Catalyst screening
+  - Design of Experiments
+  - Formulation screening (16)
+  - Process optimization
   - Supported-catalyst synthesis
   - GC / GC-MS product identification
   - Reaction-network mapping
   - Process concept design
-  - Techno-economic thinking
 collaborators: B. H. Shanks
 ---
 
@@ -36,7 +37,7 @@ Lignin is the natural feedstock for aromatics, but cellulose and hemicellulose, 
 
 ## What I did
 
-- **Screened 10+ MoO<sub>3</sub>-based catalysts**, including reduced bulk MoO<sub>3</sub> and zirconia-supported MoO<sub>3</sub>, for ambient-pressure HDO of 3-methylanisole.
+- Applied a **design of experiments screen across 16 catalyst formulations**, varying the support material and the Mo loading, to maximize p-xylene production from 3-methylanisole at ambient hydrogen pressure.
 - Characterized the catalysts (surface area, oxygen uptake, metal loading) and identified the full product slate by GC and GC-MS at different temperatures.
 - **Mapped the reaction network** connecting 3-methylanisole to every product observed.
 - Proposed an **integrated process** that pairs fermentation with HDO and hands the aromatic stream to existing petrochemical separations.
@@ -46,18 +47,13 @@ Lignin is the natural feedstock for aromatics, but cellulose and hemicellulose, 
   <figcaption>Proposed reaction network for 3-methylanisole over MoO<sub>3</sub>: hydrodeoxygenation, hydrogenolysis, methylation and cracking.</figcaption>
 </figure>
 
-## What I found so far
+## What I found
 
-- **MoO<sub>3</sub> can fully deoxygenate 3-methylanisole into aromatics** at the higher temperature tested, with toluene and xylenes as the main products.
-- **Temperature and support tune the BTX split.** Changing the temperature, or moving from bulk to zirconia-supported MoO<sub>3</sub>, shifts the balance between toluene, xylenes and heavier aromatics. The supported catalyst favors xylenes and suppresses cracking to benzene.
-- **Methylation is a big part of the chemistry,** which is useful because p-xylene, the feedstock for PET, is one of the most valuable products.
+- **Xylene selectivity doubled,** from 15% to 32%, an improvement of 17 percentage points.
+- **p-Xylene selectivity tripled,** from 3.5% to 11%. p-Xylene is the feedstock for PET and one of the most valuable products in the BTX slate.
+- **Surface properties are the lever.** Both gains came from tuning the catalyst's surface properties through the choice of support and Mo loading, building on our [Sabatier descriptor work](research-sabatier-descriptors.html).
+- **Methylation is a big part of the chemistry,** which is what makes xylenes reachable from a single-ring feed.
 
-## What comes next
-
-- A **support library** (ZrO<sub>2</sub>, Al<sub>2</sub>O<sub>3</sub>, TiO<sub>2</sub>, SiO<sub>2</sub>, H-ZSM-5) at different MoO<sub>3</sub> loadings, building on our [Sabatier descriptor work](research-sabatier-descriptors.html), to steer selectivity toward the most valuable aromatics.
-- **Kinetic and mechanistic studies** of HDO and methylation over the best catalysts, paired with characterization.
-- A **techno-economic analysis** to decide whether a bioethanol plant should run the HDO step itself or ship 3-methylanisole or crude BTX to a petrochemical site.
-
-## Why it matters for industry
+## Why it matters
 
 The route creates a new revenue stream for bioethanol and biogas plants and a bio-based supply of BTX that fits **existing bioethanol plants and petrochemical infrastructure**, with product selectivity tunable through catalyst design.

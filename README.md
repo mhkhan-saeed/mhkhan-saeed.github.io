@@ -17,10 +17,10 @@ Open the file on github.com, click the pencil icon, make your change, and click 
 
 | I want to… | Edit this file |
 | --- | --- |
-| Change my email, phone, headline, links or "seeking" line | `src/_data/site.yml` |
+| Change my emails (Iowa State and personal), phone, headline, links or "seeking" line | `src/_data/site.yml` |
 | Add a news item (award, conference, paper) | `src/_data/news.yml`: copy the example block at the top |
 | Add a paper, talk or poster | `src/_data/publications.yml` |
-| Update the CV page | `src/_data/cv.yml` |
+| Update the CV page and the home page's "What I bring" section | `src/_data/cv.yml` (keep it in step with the PDF) |
 | Replace the downloadable CV | Upload a new PDF named `Khan_CV.pdf` into `src/assets/files/` |
 | Reorder or hide sections on the home page | `src/_data/home.yml` |
 | Change the menu, or remove a page from it | `src/_data/navigation.yml` |

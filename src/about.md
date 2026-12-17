@@ -3,8 +3,8 @@ layout: layouts/page.njk
 permalink: about.html
 title: About me
 eyebrow: About
-description: Background, approach and career goals of Mahmudul Hasan Khan, catalysis Ph.D. candidate at Iowa State University.
-lead: I am a chemical engineer who works where catalyst chemistry meets reactor reality. My Ph.D. asks what it takes for a molybdenum oxide catalyst to turn biomass-derived oxygenates into petrochemical feedstocks on real, mixed feeds, for long enough to be worth building.
+description: Background, experience and career goals of Mahmudul Hasan Khan, chemical engineering Ph.D. candidate at Iowa State University pursuing semiconductor process engineering roles.
+lead: I am a chemical engineer who develops and troubleshoots gas–solid surface processes. I change process conditions and materials, measure what happens at the surface, and trace performance loss to its root cause.
 ---
 
 <figure class="about-photo">
@@ -13,29 +13,36 @@ lead: I am a chemical engineer who works where catalyst chemistry meets reactor 
 
 ## What I work on
 
-I am a Ph.D. candidate in Chemical Engineering at Iowa State University, advised by Prof. Brent H. Shanks and part of the NSF Center for Biorenewable Chemicals (CBiRC). My research is on hydrodeoxygenation (HDO): removing oxygen from lignin-derived and fermentation-derived molecules over molybdenum oxide catalysts at ambient hydrogen pressure, so that the products are aromatics and olefins that drop straight into existing petrochemical infrastructure.
+I am a Ph.D. candidate in Chemical Engineering at Iowa State University (expected February 2027), advised by Prof. Brent H. Shanks and part of the Center for Biorenewable Chemicals (CBiRC). I have 4+ years of hands-on experience in process development, surface reactions, materials synthesis and characterization, wet chemistry, and data-driven root-cause analysis.
 
-I break catalyst design into four coupled problems, and my projects map onto them:
+My research converts biomass waste into petrochemical aromatics over molybdenum oxide surfaces. I led three cross-functional projects and co-authored a fourth:
 
-- **Adsorption.** Real feeds are mixtures. I developed a kinetic way to measure how strongly different oxygenates compete for the same active sites.
-- **Selectivity.** I helped show how the oxide support steers a molybdenum oxide catalyst toward the products you want.
-- **Stability.** I study why the catalyst loses activity, how to regenerate it, and how pretreatment might make it last longer.
-- **Process viability.** I am testing a route from a bioethanol-plant byproduct to benzene, toluene and xylenes, and sketched how it could plug into an existing plant.
+- **Failure analysis.** I traced 30–70% activity loss to four concurrent failure mechanisms, including conversion to a 20× less active phase, by correlating time-on-stream kinetics with XPS, XRD, TGA, Raman, SEM and TEM.
+- **Corrective-action testing.** I designed and evaluated 6+ pretreatment and regeneration protocols, quantified a persistent 33% productivity loss per 20 h cycle, and achieved full activity recovery by calcination.
+- **Mixed-feed kinetic modeling.** From 100+ controlled flow-reactor experiments, I ranked 7 feed molecules across a 70× surface-binding range and showed that single-feed tests overestimate aromatic selectivity by up to 4×.
+- **DOE screening and optimization.** A design-of-experiments screen across 16 catalyst formulations doubled xylene selectivity (15% to 32%) and tripled p-xylene selectivity (3.5% to 11%).
+- **Catalyst design rules.** I synthesized and characterized 15 catalysts on 5 support materials; two independent surface descriptors explain a 12× activity span and a 3–16% byproduct range.
 
 The details are on the [Research](research.html) page.
 
-## How I like to work
+## How I work
 
-I can own a catalyst across its development cycle: synthesis, screening, kinetic and selectivity testing, deactivation troubleshooting, and turning the results into a process decision. I build and run packed-bed microreactors, check that I am measuring chemistry and not mass transfer, and pair kinetics with characterization (XRD, XPS, chemisorption, electron microscopy) to explain what the rates are telling me.
+I am the primary owner of my group's packed-bed reactor system, GC/GC-MS, and Micromeritics chemisorption and physisorption instruments, and I serve as the group's lab safety inspector. I use SPC charts (I-MR, X-bar/R) to monitor reactor stability and fishbone analysis to find root causes. With it I have eliminated gas leaks between the microreactor and GC-MS, restored a GC-TCD detector signal with a new manifold, and isolated an FTIR–DRIFTS failure to the reaction chamber. I also built a Python pipeline for automated GC peak integration that cut processing from 2 h to 5 min per batch.
 
-## Before catalysis
+I have trained and mentored two undergraduate researchers, trained fellow graduate students on lab techniques, and collaborated with three partner research groups, including a computational (DFT) group.
 
-Before graduate school I worked on the measurement and safety side of industrial chemistry. At BUET I analyzed water and soil samples from two transboundary river basins for a national water-quality monitoring study, and as an undergraduate I turned coconut husk into activated carbon for wastewater treatment. I then spent time in Health, Safety and Environment at Chevron Bangladesh, reviewing internal safety audits and writing the monthly safety briefings. Both experiences shaped how I treat method discipline and process safety: as part of the result, not an afterthought.
+## Toward semiconductor processing
+
+My work is built on controlled-atmosphere surface chemistry: reduction, oxidation and carburization of oxide surfaces, thermal annealing, precursor deposition on oxide substrates, and Iridium deposition by PVD sputtering over MoO<sub>3</sub>. I have completed coursework in thin-film deposition, etching and metrology, including EPFL's Micro and Nanofabrication (MEMS) course covering CVD, PECVD, PVD, ALD, plasma physics, reactive ion etching and wet etching.
+
+## Before graduate school
+
+As a Health, Safety and Environment intern at Chevron in Dhaka, I reviewed internal safety audit findings and proposed about 10 corrective actions, including safety valve upgrades and replacement. I evaluated 200+ reported injuries, near misses and positive safety observations using SWOT and Pareto analyses, updated compliance records in an 8,000+ entry regulatory workbook, and developed four "Safety Moment" presentations on lessons from chemical plant incidents.
 
 ## Teaching and leadership
 
-I have taught the undergraduate unit-operations laboratory (mass transfer and staged operations) and Environmental Chemodynamics at Iowa State, and served as Vice President and Professional Development Chair of the Chemical Engineering Graduate Student Organization.
+I led liquid-liquid extraction and absorption unit-operations labs for 24 senior students and weekly problem-solving sessions for 30 students in Environmental Chemodynamics. In the Chemical Engineering Graduate Student Organization, I organized 8 professional development events and a 5-member industry panel as Professional Development Chair (2023–24), and served as Vice President (2024–25).
 
 ## What I am looking for
 
-{{ site.seeking }} Seeking full-time roles in R&D, process development, and process engineering from mid-2027. I’m especially interested in positions where surface chemistry, reaction kinetics, and materials characterization drive decisions, whether in catalysis and chemicals, refining and biorefining, or semiconductor manufacturing processes such as thin-film deposition, etch, and surface treatment. You can reach me at [{{ site.email }}](mailto:{{ site.email }}).
+I am pursuing semiconductor process engineering and process development roles. My Ph.D. is expected in February 2027. You can reach me at [{{ site.email }}](mailto:{{ site.email }}){% if site.email_personal %} or [{{ site.email_personal }}](mailto:{{ site.email_personal }}){% endif %}.

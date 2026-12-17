@@ -2,14 +2,16 @@
 layout: layouts/base.njk
 permalink: cv.html
 title: CV
-description: Education, research and industry experience, skills and awards of Mahmudul Hasan Khan.
+description: Professional summary, technical skills, experience, education and publications of Mahmudul Hasan Khan.
 ---
+{#- This page is built from src/_data/cv.yml, in the same order as the PDF CV. -#}
+{%- from "macros.njk" import authorList %}
 <div class="wrap page">
   <header class="page-head page-head-row">
     <div>
       <p class="eyebrow">Curriculum vitae</p>
       <h1>CV</h1>
-      <p class="lead">The highlights are below. The full CV is available as a PDF, updated {{ site.cv_updated }}.</p>
+      <p class="lead">The same content as my CV, updated {{ site.cv_updated }}.</p>
     </div>
     <a class="btn btn-primary" href="{{ site.cv_file }}">Download CV (PDF)</a>
   </header>
@@ -30,17 +32,31 @@ description: Education, research and industry experience, skills and awards of M
   </ol>
   {%- endmacro %}
 
-  {%- if cv.education %}<section class="cv-section" aria-labelledby="cv-edu"><h2 id="cv-edu">Education</h2>{{ timeline(cv.education) }}</section>{% endif %}
-  {%- if cv.experience %}<section class="cv-section" aria-labelledby="cv-exp"><h2 id="cv-exp">Experience</h2>{{ timeline(cv.experience) }}</section>{% endif %}
+  {%- if cv.summary %}
+  <section class="cv-section" aria-labelledby="cv-summary"><h2 id="cv-summary">Professional summary</h2>
+    <ul class="plain-list">{% for s in cv.summary %}<li>{{ s | safe }}</li>{% endfor %}</ul>
+  </section>
+  {%- endif %}
   {%- if cv.skills %}
   <section class="cv-section" aria-labelledby="cv-skills"><h2 id="cv-skills">Technical skills</h2>
     <dl class="skills">{% for s in cv.skills %}<div><dt>{{ s.area }}</dt><dd>{{ s.items | safe }}</dd></div>{% endfor %}</dl>
   </section>
   {%- endif %}
-  {%- if cv.awards %}<section class="cv-section" aria-labelledby="cv-awards"><h2 id="cv-awards">Awards, fellowships and proposals</h2>{{ timeline(cv.awards) }}</section>{% endif %}
-  {%- if cv.service %}
-  <section class="cv-section" aria-labelledby="cv-service"><h2 id="cv-service">Leadership and memberships</h2>
-    <ul class="plain-list">{% for s in cv.service %}<li>{{ s | safe }}</li>{% endfor %}</ul>
+  {%- if cv.experience %}<section class="cv-section" aria-labelledby="cv-exp"><h2 id="cv-exp">Professional experience</h2>{{ timeline(cv.experience) }}</section>{% endif %}
+  {%- if cv.education %}<section class="cv-section" aria-labelledby="cv-edu"><h2 id="cv-edu">Education</h2>{{ timeline(cv.education) }}</section>{% endif %}
+  {%- if cv.leadership or cv.memberships %}
+  <section class="cv-section" aria-labelledby="cv-lead"><h2 id="cv-lead">Leadership and professional activities</h2>
+    {%- if cv.leadership %}{{ timeline(cv.leadership) }}{% endif %}
+    {%- if cv.memberships %}<p class="cv-memberships"><strong>Memberships:</strong> {{ cv.memberships | safe }}</p>{% endif %}
   </section>
   {%- endif %}
+  <section class="cv-section" aria-labelledby="cv-pubs"><h2 id="cv-pubs">Selected publications, peer review and awards</h2>
+    <ul class="plain-list cv-pubs">
+      {%- for p in publications.papers %}{% if p.journal == "ACS Catalysis" %}
+      <li>{{ authorList(p.authors, publications.me) }}, {{ p.year }}. {{ p.title | safe }}. <em>{{ p.journal }}</em>, {{ p.details | replace(p.year + ", ", "") }}. <a href="https://doi.org/{{ p.doi }}" target="_blank" rel="noopener">DOI</a></li>
+      {%- endif %}{% endfor %}
+      {%- if cv.publications_note %}<li>{{ cv.publications_note | md | safe }}</li>{% endif %}
+    </ul>
+    {%- if cv.honors %}{{ timeline(cv.honors) }}{% endif %}
+  </section>
 </div>
