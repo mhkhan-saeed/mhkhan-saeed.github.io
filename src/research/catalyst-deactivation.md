@@ -9,10 +9,10 @@ reaction: MoO<sub>3</sub> <span class="arrow">→</span> MoO<sub>3−x</sub> (ac
 # card_link: add a link here (e.g. the DOI once published) to make this project card clickable.
 summary: Traced 30–70% activity loss to four concurrent failure mechanisms by correlating time-on-stream kinetics with XPS, XRD, TGA, Raman, SEM and TEM, then tested 6+ pretreatment and regeneration protocols as corrective actions.
 lead: Molybdenum oxide is a promising catalyst for turning lignin into unsaturated hydrocarbons, but it slowly loses activity on stream. Before it can be used industrially, we need to know why, and whether a smarter catalyst or pretreatment can prevent it.
-image: assets/img/figures/moo3-deactivation-concept.svg
-thumb: assets/img/figures/moo3-deactivation-concept.svg
-image_alt: "Concept diagram: bulk MoO3 is reduced in hydrogen to an active catalyst with oxygen vacancies and Mo5+ sites that runs the HDO cycle; over time on stream it deactivates by over-reduction to MoO2, carbon uptake into an oxycarbohydride phase, and coke; calcining in air and re-reducing regenerates it."
-image_caption: How a MoO<sub>3</sub> HDO catalyst activates, deactivates and is regenerated. Concept diagram.
+image: assets/img/figures/moo3-deactivation-mechanism.png
+thumb: assets/img/figures/moo3-deactivation-mechanism.png
+image_alt: "Proposed deactivation mechanism. Mo(VI) is reduced by H2 to active Mo(V), which is re-oxidized through the reverse Mars–van Krevelen cycle; further reduction to Mo(IV) forms a MoO2 sink with no regeneration of active sites, so the Mo(VI) source is depleted. Mo(V) increases while the HDO rate falls, so part of the Mo(V) is likely inaccessible. On the surface, graphitic carbon covers Mo(V) sites, carbidic Mo–C blocks oxygen adsorption, and oxycarbide Mo–O–C sites may slow the redox cycle. Together: Mo(VI) source depleted, MoO2 sink accumulates, Mo(V) partly inaccessible and carbon blocks sites, leading to deactivation."
+image_caption: "Proposed deactivation mechanism: four concurrent pathways, from depletion of the Mo(VI) source and accumulation of a MoO<sub>2</sub> sink to Mo(V) sites made inaccessible and carbon blocking the surface."
 links:
   - label: NAM29 poster (2025)
     url: publications.html
@@ -42,7 +42,7 @@ The literature offers two competing pictures of how MoO<sub>3</sub> loses activi
 
 ## What I found
 
-- **30–70% activity loss from four concurrent failure mechanisms.** The losses trace to surface reduction and carbon buildup acting together, including conversion to a phase that is **20× less active**.
+- **30–70% activity loss from four concurrent failure mechanisms.** The Mo(VI) source is depleted, an inactive MoO<sub>2</sub> sink accumulates, part of the active Mo(V) becomes inaccessible, and carbon blocks surface sites. One of them is conversion to a phase that is **20× less active**.
 - **The feed sets the decay rate.** How fast the catalyst deactivates varies **5×** with feed composition.
 - **Pretreatment cannot stabilize the catalyst.** Every pretreatment left a persistent **33% productivity loss per 20 h cycle**.
 - **The catalyst is fully regenerable.** Calcining in air recovers full activity, so regeneration, not pretreatment, is the practical way to manage lifetime.
