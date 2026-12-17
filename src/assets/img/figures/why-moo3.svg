@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 480" role="img" aria-labelledby="t d">
 <title id="t">Hydrodeoxygenation over conventional catalysts versus bulk MoO3</title>
-<desc id="d">Lignin-derived phenolics (phenol, anisole, m-cresol, guaiacol) over Mo sulfide or noble-metal catalysts at 1 to 80 bar hydrogen give ring-saturated products such as cyclohexane, cyclohexanol, methylcyclohexane and 2-methylcyclohexanol. Over bulk MoO3 at 1 bar hydrogen and 320 °C they give aromatic products: benzene, toluene and phenol.</desc>
+<desc id="d">Lignin-derived phenolics (phenol, anisole, m-cresol, guaiacol) over Mo sulfide or noble-metal catalysts at 1 to 80 bar hydrogen give ring-saturated products such as cyclohexane, cyclohexanol, methylcyclohexane and 2-methylcyclohexanol. Over bulk MoO3 at 1 bar hydrogen and 320 °C they give aromatic petrochemical feedstocks: benzene, toluene and p-xylene.</desc>
 <rect width="1180" height="480" fill="#FFFFFF"/>
 <rect x="455" y="64" width="270" height="345" rx="14" fill="#F4F3F1" stroke="#C9C6C0" stroke-width="1.6"/>
 <text x="590.0" y="46.0" font-size="19" text-anchor="middle" fill="#1A1B1E" font-weight="600" font-family="'IBM Plex Sans','Helvetica Neue',Arial,sans-serif" >Lignin-derived phenolics</text>
@@ -54,7 +54,7 @@
 <text x="217.5" y="358.0" font-size="15" text-anchor="middle" fill="#5E636B" font-weight="400" font-family="'IBM Plex Sans','Helvetica Neue',Arial,sans-serif" >2-methyl-</text>
 <text x="217.5" y="376.0" font-size="15" text-anchor="middle" fill="#5E636B" font-weight="400" font-family="'IBM Plex Sans','Helvetica Neue',Arial,sans-serif" >cyclohexanol</text>
 <rect x="890" y="64" width="270" height="345" rx="14" fill="#F9ECEE" stroke="#D9A2AB" stroke-width="1.6"/>
-<text x="1025.0" y="46.0" font-size="19" text-anchor="middle" fill="#A6192E" font-weight="600" font-family="'IBM Plex Sans','Helvetica Neue',Arial,sans-serif" >Aromatic products</text>
+<text x="1025.0" y="46.0" font-size="19" text-anchor="middle" fill="#A6192E" font-weight="600" font-family="'IBM Plex Sans','Helvetica Neue',Arial,sans-serif" >Aromatic feedstocks (BTX)</text>
 <polygon points="962.5,120.0 988.5,135.0 988.5,165.0 962.5,180.0 936.5,165.0 936.5,135.0" fill="none" stroke="#1A1B1E" stroke-width="2.2" stroke-linejoin="round"/>
 <line x1="965.2" y1="129.4" x2="979.0" y2="137.3" stroke="#1A1B1E" stroke-width="2.2" stroke-linecap="round"/>
 <line x1="979.0" y1="162.7" x2="965.2" y2="170.6" stroke="#1A1B1E" stroke-width="2.2" stroke-linecap="round"/>
@@ -70,9 +70,9 @@
 <line x1="1027.7" y1="281.4" x2="1041.5" y2="289.3" stroke="#1A1B1E" stroke-width="2.2" stroke-linecap="round"/>
 <line x1="1041.5" y1="314.7" x2="1027.7" y2="322.6" stroke="#1A1B1E" stroke-width="2.2" stroke-linecap="round"/>
 <line x1="1005.8" y1="310.0" x2="1005.8" y2="294.0" stroke="#1A1B1E" stroke-width="2.2" stroke-linecap="round"/>
-<line x1="1025.0" y1="272.0" x2="1025.0" y2="257.0" stroke="#1A1B1E" stroke-width="2.2" stroke-linecap="round"/>
-<text x="1025.0" y="250.0" font-size="15" text-anchor="middle" fill="#1A1B1E" font-weight="400" font-family="'IBM Plex Sans','Helvetica Neue',Arial,sans-serif" >OH</text>
-<text x="1025.0" y="358.0" font-size="15" text-anchor="middle" fill="#5E636B" font-weight="400" font-family="'IBM Plex Sans','Helvetica Neue',Arial,sans-serif" >phenol</text>
+<line x1="1025.0" y1="272.0" x2="1025.0" y2="248.0" stroke="#1A1B1E" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="1025.0" y1="332.0" x2="1025.0" y2="356.0" stroke="#1A1B1E" stroke-width="2.2" stroke-linecap="round"/>
+<text x="1025.0" y="382.0" font-size="15" text-anchor="middle" fill="#5E636B" font-weight="400" font-family="'IBM Plex Sans','Helvetica Neue',Arial,sans-serif" >p-xylene</text>
 <polygon points="441,229.0 326,229.0 326,219.0 304,236 326,253.0 326,243.0 441,243.0" fill="#9A9FA7"/>
 <text x="372.5" y="170.0" font-size="16" text-anchor="middle" fill="#1A1B1E" font-weight="600" font-family="'IBM Plex Sans','Helvetica Neue',Arial,sans-serif" >Mo sulfide or</text>
 <text x="372.5" y="190.0" font-size="16" text-anchor="middle" fill="#1A1B1E" font-weight="600" font-family="'IBM Plex Sans','Helvetica Neue',Arial,sans-serif" >noble metal</text>
