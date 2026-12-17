@@ -3,7 +3,7 @@ layout: layouts/page.njk
 permalink: about.html
 title: About me
 eyebrow: About
-description: Background, experience and career goals of Mahmudul Hasan Khan, chemical engineering Ph.D. candidate at Iowa State University pursuing semiconductor process engineering roles.
+description: Background, experience and career goals of Mahmudul Hasan Khan, chemical engineering Ph.D. candidate at Iowa State University seeking engineering roles in the semiconductor industry.
 lead: I am a chemical engineer who develops and troubleshoots gas–solid surface processes. I change process conditions and materials, measure what happens at the surface, and trace performance loss to its root cause.
 ---
 
@@ -31,7 +31,7 @@ I am the primary owner of my group's packed-bed reactor system, GC/GC-MS, and Mi
 
 I have trained and mentored two undergraduate researchers, trained fellow graduate students on lab techniques, and collaborated with three partner research groups, including a computational (DFT) group.
 
-## Toward semiconductor processing
+## Toward the semiconductor industry
 
 My work is built on controlled-atmosphere surface chemistry: reduction, oxidation and carburization of oxide surfaces, thermal annealing, precursor deposition on oxide substrates, and Iridium deposition by PVD sputtering over MoO<sub>3</sub>. I have completed coursework in thin-film deposition, etching and metrology, including EPFL's Micro and Nanofabrication (MEMS) course covering CVD, PECVD, PVD, ALD, plasma physics, reactive ion etching and wet etching.
 
@@ -45,4 +45,4 @@ I led liquid-liquid extraction and absorption unit-operations labs for 24 senior
 
 ## What I am looking for
 
-I am pursuing semiconductor process engineering and process development roles. My Ph.D. is expected in February 2027. You can reach me at [{{ site.email }}](mailto:{{ site.email }}){% if site.email_personal %} or [{{ site.email_personal }}](mailto:{{ site.email_personal }}){% endif %}.
+I am seeking engineering roles in the semiconductor industry, across R&D, process, product and field service engineering. My Ph.D. is expected in February 2027. You can reach me at [{{ site.email }}](mailto:{{ site.email }}){% if site.email_personal %} or [{{ site.email_personal }}](mailto:{{ site.email_personal }}){% endif %}.

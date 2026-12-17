@@ -13,7 +13,7 @@ location: Ames, Iowa
 headline: Chemical engineer with 4+ years of hands-on experience in process development, surface reactions, materials synthesis and characterization, wet chemistry, and data-driven root-cause analysis.
 
 # The "what I'm looking for" line on the home page. Leave blank ("") to hide it.
-seeking: Pursuing semiconductor process engineering and process development roles · Ph.D. expected February 2027
+seeking: Seeking engineering roles in the semiconductor industry · Ph.D. expected February 2027
 
 # Your emails. "email" is the main one (used by the Email me button).
 # Delete the email_personal line to show only one address.
@@ -36,4 +36,4 @@ cv_updated: December 2026
 photo: assets/img/headshot-800.jpg
 
 # Text search engines and link previews (LinkedIn, Slack) show for the site.
-description: Mahmudul Hasan Khan, chemical engineering Ph.D. candidate at Iowa State University. Process development, surface reactions, materials characterization and metrology, SPC and root-cause analysis. Pursuing semiconductor process engineering roles.
+description: Mahmudul Hasan Khan, chemical engineering Ph.D. candidate at Iowa State University. Process development, surface reactions, materials characterization and metrology, SPC and root-cause analysis. Seeking engineering roles in the semiconductor industry.
