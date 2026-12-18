@@ -1,0 +1,13 @@
+{#- Positions timeline for the About page. Content lives in src/_data/positions.yml. -#}
+<ol class="positions">
+  {%- for p in positions %}
+  <li class="pos">
+    <div class="pos-dates">{% for r in p.roles %}<span>{{ r.dates }}</span>{% endfor %}</div>
+    <div class="pos-body">
+      {%- for r in p.roles %}<p class="pos-title">{{ r.title }}</p>{% endfor %}
+      <p class="pos-org">{{ p.org }}{% if p.unit %}<span>{{ p.unit }}</span>{% endif %}</p>
+      {%- if p.points %}<ul class="pos-points">{% for pt in p.points %}<li>{{ pt | md | safe }}</li>{% endfor %}</ul>{% endif %}
+    </div>
+  </li>
+  {%- endfor %}
+</ol>

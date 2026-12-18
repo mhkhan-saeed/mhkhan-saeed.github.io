@@ -35,13 +35,9 @@ I have trained and mentored two undergraduate researchers, trained fellow gradua
 
 My work is built on controlled-atmosphere surface chemistry: reduction, oxidation and carburization of oxide surfaces, thermal annealing, precursor deposition on oxide substrates, and Iridium deposition by PVD sputtering over MoO<sub>3</sub>. I have completed coursework in thin-film deposition, etching and metrology, including EPFL's Micro and Nanofabrication (MEMS) course covering CVD, PECVD, PVD, ALD, plasma physics, reactive ion etching and wet etching.
 
-## Before graduate school
+## Positions
 
-As a Health, Safety and Environment intern at Chevron in Dhaka, I reviewed internal safety audit findings and proposed about 10 corrective actions, including safety valve upgrades and replacement. I evaluated 200+ reported injuries, near misses and positive safety observations using SWOT and Pareto analyses, updated compliance records in an 8,000+ entry regulatory workbook, and developed four "Safety Moment" presentations on lessons from chemical plant incidents.
-
-## Teaching and leadership
-
-I led liquid-liquid extraction and absorption unit-operations labs for 24 senior students and weekly problem-solving sessions for 30 students in Environmental Chemodynamics. In the Chemical Engineering Graduate Student Organization, I organized 8 professional development events and a 5-member industry panel as Professional Development Chair (2023–24), and served as Vice President (2024–25).
+{% include "positions.njk" %}
 
 ## What I am looking for
 
