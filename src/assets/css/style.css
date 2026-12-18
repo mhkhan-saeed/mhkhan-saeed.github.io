@@ -266,26 +266,21 @@ a.card-box:hover { border-color: var(--accent); }
   .page-body .about-photo { position: absolute; right: 0; top: 0; width: 280px; max-width: 280px; margin: 0; }
 }
 
-/* ---------- about: positions timeline ---------- */
-.prose .positions { list-style: none; padding: 0; margin-top: 1.2em; display: flex; flex-direction: column; gap: 0; }
+/* ---------- about: positions (CV style: title left, dates right) ---------- */
+.prose .positions { list-style: none; padding: 0; margin-top: 1.2em; }
 .prose .positions > li + li { margin-top: 0; }
-.pos { display: grid; grid-template-columns: 11.5em minmax(0, 1fr); gap: 4px 24px; padding-block: 20px; border-top: 1px solid var(--line); }
+.pos { padding-block: 20px; border-top: 1px solid var(--line); }
 .pos:last-child { border-bottom: 1px solid var(--line); }
-.pos-dates { display: flex; flex-direction: column; }
-.pos-dates span, .pos-title { line-height: 1.6rem; min-height: 1.6rem; }
-.pos-dates span { font-family: var(--font-mono); font-size: 0.84rem; font-weight: 600; color: var(--accent); font-variant-numeric: tabular-nums; white-space: nowrap; }
-.pos-body { min-width: 0; }
-.prose .pos-body > * + * { margin-top: 0; }
+.prose .pos > * + * { margin-top: 0; }
+.pos-role { display: flex; justify-content: space-between; align-items: baseline; gap: 4px 20px; flex-wrap: wrap; }
+.pos-role + .pos-role { margin-top: 2px !important; }
 .pos-title { font-weight: 600; font-size: 1.04rem; }
-.pos-org { color: var(--ink-2); font-size: 0.95rem; margin-top: 2px !important; }
-.pos-org span { display: block; color: var(--muted); font-size: 0.88rem; }
+.pos-sep { display: none; }
+.pos-dates { font-family: var(--font-mono); font-size: 0.84rem; font-weight: 600; color: var(--accent); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.pos-org { color: var(--ink-2); font-size: 0.95rem; margin-top: 4px !important; }
+.pos-unit { color: var(--muted); font-size: 0.88rem; }
 .prose .pos-points { margin-top: 10px !important; padding-left: 1.1em; font-size: 0.96rem; }
 .prose .pos-points li + li { margin-top: 0.35em; }
-@media (max-width: 640px) {
-  .pos { grid-template-columns: 1fr; }
-  .pos-dates { flex-direction: row; flex-wrap: wrap; gap: 0 14px; }
-  .pos-dates span + span::before { content: "· "; color: var(--muted); }
-}
 
 /* ---------- figures ---------- */
 .plate { margin: 0; background: var(--plate); border: 1px solid var(--plate-line); border-radius: var(--radius); padding: 16px; display: flex; flex-direction: column; gap: 12px; }

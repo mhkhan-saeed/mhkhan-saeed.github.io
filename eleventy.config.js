@@ -9,6 +9,10 @@ export default function (eleventyConfig) {
   // Let content files and data files be written in YAML (.yml), which is easier to edit than JSON.
   eleventyConfig.addDataExtension("yml,yaml", (contents) => yaml.load(contents));
 
+  // A new number on every build, added to the stylesheet's address so browsers
+  // always fetch the latest styles instead of an old cached copy.
+  eleventyConfig.addGlobalData("buildTime", () => Date.now());
+
   // Copy images, files (CV) and styles to the finished site unchanged.
   eleventyConfig.addPassthroughCopy("src/assets");
   eleventyConfig.addPassthroughCopy({ "src/CNAME": "CNAME" });

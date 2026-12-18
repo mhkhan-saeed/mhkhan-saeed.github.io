@@ -2,12 +2,13 @@
 <ol class="positions">
   {%- for p in positions %}
   <li class="pos">
-    <div class="pos-dates">{% for r in p.roles %}<span>{{ r.dates }}</span>{% endfor %}</div>
-    <div class="pos-body">
-      {%- for r in p.roles %}<p class="pos-title">{{ r.title }}</p>{% endfor %}
-      <p class="pos-org">{{ p.org }}{% if p.unit %}<span>{{ p.unit }}</span>{% endif %}</p>
-      {%- if p.points %}<ul class="pos-points">{% for pt in p.points %}<li>{{ pt | md | safe }}</li>{% endfor %}</ul>{% endif %}
-    </div>
+    {%- for r in p.roles %}
+    <p class="pos-role"><span class="pos-title">{{ r.title }}</span> <span class="pos-sep" aria-hidden="true">·</span> <span class="pos-dates">{{ r.dates }}</span></p>
+    {%- endfor %}
+    <p class="pos-org">{{ p.org }}{% if p.unit %}<br><span class="pos-unit">{{ p.unit }}</span>{% endif %}</p>
+    {%- if p.points %}
+    <ul class="pos-points">{% for pt in p.points %}<li>{{ pt | md | safe }}</li>{% endfor %}</ul>
+    {%- endif %}
   </li>
   {%- endfor %}
 </ol>
